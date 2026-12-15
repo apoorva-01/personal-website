@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-15",
   "shipped": {
     "prs": 76,
     "repos": 37,
     "languages": 9,
-    "reach": 585622,
+    "reach": 585847,
     "privatePrs": 0,
     "privateRepos": 0,
     "rows": [
@@ -12,7 +12,7 @@
         "date": "2026-08-08",
         "lang": "RS",
         "repo": "zed-industries/zed",
-        "stars": 96751,
+        "stars": 96865,
         "num": 61128,
         "title": "text_finder: Highlight the query as a regex when the regex filter is on",
         "docs": false
@@ -21,7 +21,7 @@
         "date": "2026-10-22",
         "lang": "PY",
         "repo": "home-assistant/core",
-        "stars": 92845,
+        "stars": 92871,
         "num": 175799,
         "title": "Migrate ubus from DeviceScanner to ScannerEntity and add config flow",
         "docs": false
@@ -30,7 +30,7 @@
         "date": "2026-08-20",
         "lang": "C++",
         "repo": "duckdb/duckdb",
-        "stars": 43972,
+        "stars": 43952,
         "num": 23782,
         "title": "Fix percentile_cont/disc(0) with descending order",
         "docs": false
@@ -39,7 +39,7 @@
         "date": "2026-07-02",
         "lang": "PY",
         "repo": "PostHog/posthog",
-        "stars": 41543,
+        "stars": 41558,
         "num": 66505,
         "title": "fix: stop bigint filter values from crashing the feature flags page",
         "docs": false
@@ -48,7 +48,7 @@
         "date": "2026-07-21",
         "lang": "TS",
         "repo": "directus/directus",
-        "stars": 39006,
+        "stars": 39011,
         "num": 27864,
         "title": "Fix aliased relational fields returning null in GraphQL when nested inside a M2A field",
         "docs": false
@@ -57,7 +57,7 @@
         "date": "2026-07-14",
         "lang": "JV",
         "repo": "keycloak/keycloak",
-        "stars": 38350,
+        "stars": 38368,
         "num": 50641,
         "title": "Fix ConcurrentModificationException updating organization attributes",
         "docs": false
@@ -66,7 +66,7 @@
         "date": "2026-07-08",
         "lang": "GO",
         "repo": "weaviate/weaviate",
-        "stars": 16995,
+        "stars": 16998,
         "num": 12049,
         "title": "gh-12041 return 422 for batch delete with missing match fields",
         "docs": false
@@ -75,7 +75,7 @@
         "date": "2026-07-09",
         "lang": "PY",
         "repo": "livekit/agents",
-        "stars": 15585,
+        "stars": 15593,
         "num": 6362,
         "title": "fix(azure): recover from STT error cancellations instead of hanging",
         "docs": false
@@ -102,7 +102,7 @@
         "date": "2026-07-26",
         "lang": "PY",
         "repo": "sqlfluff/sqlfluff",
-        "stars": 10059,
+        "stars": 10062,
         "num": 8222,
         "title": "Postgres: stop LT01 spacing array types like `int []`",
         "docs": false
@@ -111,7 +111,7 @@
         "date": "2026-07-01",
         "lang": "PY",
         "repo": "falconry/falcon",
-        "stars": 9820,
+        "stars": 9821,
         "num": 2672,
         "title": "fix(uri): preserve literal plus when unquote_plus is disabled",
         "docs": false
@@ -138,7 +138,7 @@
         "date": "2026-06-30",
         "lang": "PY",
         "repo": "mne-tools/mne-python",
-        "stars": 3634,
+        "stars": 3635,
         "num": 13999,
         "title": "Fix write_fine_calibration mangling Neuromag channel names",
         "docs": false
@@ -156,7 +156,7 @@
         "date": "2026-07-15",
         "lang": "JS",
         "repo": "jsonata-js/jsonata",
-        "stars": 2714,
+        "stars": 2715,
         "num": 809,
         "title": "Fix $contains crash when the token is undefined",
         "docs": false
@@ -165,7 +165,7 @@
         "date": "2026-07-04",
         "lang": "PY",
         "repo": "pyparsing/pyparsing",
-        "stars": 2501,
+        "stars": 2500,
         "num": 644,
         "title": "Escape control characters in set_debug() debug output",
         "docs": false
@@ -174,7 +174,7 @@
         "date": "2026-07-06",
         "lang": "PY",
         "repo": "pygments/pygments",
-        "stars": 2229,
+        "stars": 2231,
         "num": 3177,
         "title": "Swift: keep `func` a keyword in `class func` methods",
         "docs": false
@@ -255,7 +255,7 @@
         "date": "2026-08-10",
         "lang": "MDX",
         "repo": "langchain-ai/docs",
-        "stars": 470,
+        "stars": 471,
         "num": 4958,
         "title": "Add ShannonBase vector store integration",
         "docs": false
@@ -273,7 +273,7 @@
         "date": "2026-08-29",
         "lang": "PY",
         "repo": "langchain-ai/langchain-aws",
-        "stars": 355,
+        "stars": 356,
         "num": 1182,
         "title": "fix(langgraph-checkpoint-aws): make ValkeySaver writes atomic and deduped",
         "docs": false
@@ -300,7 +300,7 @@
         "date": "2026-09-29",
         "lang": "JU",
         "repo": "langchain-ai/langchain-nvidia",
-        "stars": 216,
+        "stars": 217,
         "num": 360,
         "title": "fix: make UsageCallbackHandler token and cost state per-instance",
         "docs": false
@@ -336,7 +336,7 @@
         "date": "2026-04-29",
         "lang": "TS",
         "repo": "supabase/supabase",
-        "stars": 115936,
+        "stars": 115982,
         "num": 45299,
         "title": "docs: fix \"an\" → \"a\" grammar errors before consonant words",
         "docs": true
